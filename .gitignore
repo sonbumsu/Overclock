@@ -1,3 +1,5 @@
 node_modules
 dist
 .DS_Store
+# velog 글 초안
+velog-*.md
